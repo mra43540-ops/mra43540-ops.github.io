@@ -161,3 +161,29 @@ document.querySelectorAll("[data-selftest]").forEach(function (root) {
     setTimeout(function () { pin.remove(); rip.remove(); }, 600);
   }, { passive: true });
 })();
+
+// Blog category filter
+(function () {
+  var buttons = document.querySelectorAll("[data-filter]");
+  var cards = document.querySelectorAll("[data-blog-grid] .post-card");
+  var empty = document.querySelector("[data-blog-empty]");
+  if (!buttons.length || !cards.length) return;
+  buttons.forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      var f = btn.getAttribute("data-filter");
+      buttons.forEach(function (b) {
+        var active = b === btn;
+        b.classList.toggle("is-active", active);
+        b.setAttribute("aria-pressed", active ? "true" : "false");
+      });
+      var shown = 0;
+      cards.forEach(function (card) {
+        var cats = (card.getAttribute("data-category") || "").split(/\s+/);
+        var show = f === "all" || cats.indexOf(f) !== -1;
+        card.hidden = !show;
+        if (show) shown++;
+      });
+      if (empty) empty.hidden = shown !== 0;
+    });
+  });
+})();
