@@ -61,3 +61,4 @@
 - Blogging rule: one topic, one home. Client-intent, industry and Multan topics are published on the website blog; long step-by-step authority guides on Blogger. The same post is never duplicated on both; they cross-link instead.
 - Digital card: https://mra43540-ops.github.io/card/
 - Free tools: https://mra43540-ops.github.io/tools/ (Google review link generator, review QR code generator, WhatsApp link generator)
+- Restaurant growth game: https://mra43540-ops.github.io/game/
