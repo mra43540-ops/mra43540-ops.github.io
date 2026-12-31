@@ -62,3 +62,4 @@
 - Digital card: https://mra43540-ops.github.io/card/
 - Free tools: https://mra43540-ops.github.io/tools/ (Google review link generator, review QR code generator, WhatsApp link generator)
 - Restaurant growth game: https://mra43540-ops.github.io/game/
+
